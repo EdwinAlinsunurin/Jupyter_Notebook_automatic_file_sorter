@@ -1,0 +1,56 @@
+Head
+Material CSS for Header  to link HTML to CSS
+    <!-- Compiled and minified CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css"> 
+
+Connect Stlye CSS file
+     <link rel="stylesheet" href="style.css">    
+
+to Access Material Icons
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+Font Awesome icon
+    <script src="https://kit.fontawesome.com/7e67f115fd.js" crossorigin="anonymous"></script>
+<!-- Font Awesome cdnjs-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+Body 
+
+link HTML to Jquery (library to use to speed up the development of interactive and dynamic web application)
+    <!--to speed up efficient access from  other website-->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+link HTML to Java Script
+    <!-- Compiled and minified JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+Code resourcess
+CSS styling
+    https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight
+
+
+
+
+
+
+always need to include on actvities for practice
+material box
+video container
+circular image
+slider
+button
+FAV
+navbar 
+sidenav
+Modal
+
+
